@@ -15,14 +15,14 @@ export async function POST(req: Request) {
     const transporter = nodemailer.createTransport({
       service: "gmail",
       auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        user:'kandycommunitychurch@gmail.com',
+        pass: 'zbdtrhmpghftnrht',
       },
     });
 
     const mailOptions = {
-      from: `Kandy Community Church <${process.env.EMAIL_USER}>`,
-      to: process.env.EMAIL_RECEIVER,
+      from: `Kandy Community Church <kandycommunitychurch@gmail.com>`,
+      to: 'rasikabethel.lk@gmail.com',
       replyTo: contact,
       subject: `New Prayer Request from ${name}`,
       html: `
