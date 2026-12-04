@@ -72,18 +72,26 @@ export default function Hero() {
 
         {/* Church Logo */}
         <motion.div
-          initial={{ opacity: 0, y: -20 }}
+          initial={{ opacity: 0, y: -16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#1C2D42]/80 border-2 border-[#C59B27] p-2 flex items-center justify-center shadow-2xl backdrop-blur-md"
+          className="group relative flex items-center justify-center"
         >
-          <Image
-            src="/images/logo.png"
-            alt="Kandy Community Church Logo"
-            width={90}
-            height={90}
-            className="object-contain"
-          />
+          {/* Soft Gold Glow */}
+          <div className="absolute -inset-3 rounded-full bg-[#C59B27]/25 blur-xl group-hover:bg-[#C59B27]/40 transition-all duration-500" />
+
+          {/* Clean Circular Emblem */}
+          <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-white/95 p-1 ring-2 ring-[#FFCC00]/80 shadow-[0_10px_30px_rgba(0,0,0,0.4)] overflow-hidden transition-transform duration-300 group-hover:scale-105">
+            <div className="relative w-full h-full rounded-full overflow-hidden">
+              <Image
+                src="/images/logo.png"
+                alt="Kandy Community Church Logo"
+                fill
+                sizes="(max-width: 640px) 112px, 128px"
+                className="object-cover scale-125 translate-y-1"
+              />
+            </div>
+          </div>
         </motion.div>
 
         {/* Church Motto Badge */}
