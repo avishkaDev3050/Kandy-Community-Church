@@ -84,7 +84,7 @@ export default function Hero() {
           <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-white/95 p-1 ring-2 ring-[#FFCC00]/80 shadow-[0_10px_30px_rgba(0,0,0,0.4)] overflow-hidden transition-transform duration-300 group-hover:scale-105">
             <div className="relative w-full h-full rounded-full overflow-hidden">
               <Image
-                src="/images/logo.png"
+                src="/logo2.jpeg"
                 alt="Kandy Community Church Logo"
                 fill
                 sizes="(max-width: 640px) 112px, 128px"
