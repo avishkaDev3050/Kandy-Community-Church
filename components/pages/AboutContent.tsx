@@ -107,7 +107,7 @@ export default function AboutPage() {
                   Lead Pastors
                 </span>
                 <h2 className="text-2xl sm:text-4xl font-light text-white tracking-wide">
-                  Rev. &amp; Mrs. Dilini Wijesekara
+                  Rev. &amp; Mrs. Dilini Jayarathne
                 </h2>
               </div>
 
